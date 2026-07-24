@@ -1,7 +1,5 @@
 # Java Contract Drift Tests
 
-A Java AQA portfolio project for detecting API contract drift before a changed response reaches consumers.
-
 The repository contains a small quote service as a deterministic system under test. The automation does more than compare status codes: it generates boundary-heavy data, validates JSON Schema, checks business invariants, compares the HTTP response with PostgreSQL, reports structural drift with JSON pointers, and reduces a complex failure to a minimal replayable payload.
 
 ## The three tests
