@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: java-contract-drift-tests
+  datasource:
+    url: jdbc:postgresql://localhost:5432/contract_drift
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+server:
+  port: 8080

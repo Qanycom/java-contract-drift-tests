@@ -1,0 +1,18 @@
+package com.qanycom.contractdrift.api;
+
+import java.time.Instant;
+import java.util.List;
+import java.util.UUID;
+
+public record QuoteResponse(
+        UUID quoteId,
+        String requestFingerprint,
+        String currency,
+        int subtotalCents,
+        int discountCents,
+        int taxCents,
+        int totalCents,
+        Instant expiresAt,
+        List<QuoteItemResponse> items
+) {
+}

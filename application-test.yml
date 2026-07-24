@@ -1,0 +1,9 @@
+package com.qanycom.contractdrift.repository;
+
+import com.qanycom.contractdrift.domain.QuoteEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.UUID;
+
+public interface QuoteRepository extends JpaRepository<QuoteEntity, UUID> {
+}
